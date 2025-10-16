@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OOP</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prism-themes/themes/prism-dracula.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+<style>
+    .top-right {
+      position: fixed;
+      top: 690px;
+      right: 10px;
+      z-index: 1000;
+      background-color: #007bff;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+    }
+
+    .top-right:hover {
+      background-color: #0056b3;
+    }
+  </style>
+
+</head>
+<body>
+  <a href="#" class="top-right"><i class="fa-solid fa-robot"></i></a>
+
+  <div class="box-menu">
+    <ul>
+      <li><a href="/Trangchu/index.html"><i class="fa fa-home"></i> Home</a></li>
+      <li>
+        <a href="#"><i class="fa-solid fa-user-group"></i> About US</a>
+        <div class="box-sunmenu">
+          <ul>
+            <li class="sunmenu-hover">
+              <a href="#"><i class="fa-solid fa-blog"></i> Member <i class="fa-solid fa-angle-right"></i></a>
+              <div class="box-menu-2">
+                <ul>
+                  <li><a href="#"><i class="fa-solid fa-crown"></i> Lâm Gia Huy</a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="#"><i class="fa-solid fa-info"></i> Information</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="https://www.tiktok.com/@jerryit71" target="_blank"><i class="fa-brands fa-tiktok"></i> Kênh TikTok</a></li>
+      <li><a href="https://www.facebook.com/gia.huy.lam.702631" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a></li>
+      <li><a href="tel:0792098616"><i class="fa fa-phone"></i> Liên Hệ</a></li>
+      <li><a href="mailto:lamgiahuyctu@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> Send email</a></li>
+      <li>
+        <a href="#"><i class="fa-solid fa-book-tanakh"></i> Learn everything you can</a>
+        <div class="box-sunmenu">
+          <ul>
+            <li><a href="/Java/index.html"><i class="fa-brands fa-java"></i> JAVA</a></li>
+            <li class="menu-wrapper">
+              <div class="sunmenu-hover">
+                <a href="#"><i class="fa-solid fa-code"></i> Java OOP</a>
+                <div class="box-menu-2">
+                  <ul>
+                    <li><a href="#Các lớp và đối tượng Java">Các lớp và đối tượng Java</a></li>
+                    <li><a href="#Thuộc tính lớp Java">Thuộc tính lớp Java</a></li>
+                    <li><a href="#Phương thức lớp Java">Phương thức lớp Java</a></li>
+                    <li><a href="#Các hàm tạo Java">Các hàm tạo Java</a></li>
+                    <li><a href="#">Java từ khóa</a></li>
+                    <li><a href="#">Trình sửa đổi Java</a></li>
+                    <li><a href="#">Gói Java/API</a></li>
+                    <li><a href="#">Kế thừa Java</a></li>
+                    <li><a href="#">Đa hình Java</a></li>
+                    <li><a href="#">Từ khóa Java super</a></li>
+                    <li><a href="#">Các lớp bên trong Java</a></li>
+                    <li><a href="#">Trừu tượng Java</a></li>
+                    <li><a href="#">Giao diện Java</a></li>
+                    <li><a href="#">Java ẩn danh</a></li>
+                    <li><a href="#">Java Enum</a></li>
+                    <li><a href="#">Đầu vào người dùng</a></li>
+                    <li><a href="#">Ngày Java</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="https://www.youtube.com/@ITJerry" target="_blank"><i class="fa-brands fa-youtube"></i> My channels</a></li>
+    </ul>
+  </div>
+  <style>
+    .highlight{
+      color: red;
+    }
+  </style>
+  <div class="Class">
+    <p>1 cấu trúc cơ bản của java là:</p>
+    <pre>
+      <code class="language-java">public class Name{
+// create method or declare vd
+public void Age(int age){
+System.out.println("His name's: Zenitsu and his age's: "+age);
+}
+//OR
+int xyz = 100;
+//call and operation (thao tác)
+public static void main(String[] args){
+  Name mySon = new Main();
+  mySon.Age(25);
+  //....
+}
+      }
+      </code>
+    </pre>
+    <h1 id="Các lớp và đối tượng Java"><i class="fa fa-tags" aria-hidden="true"></i> Các lớp và đối tượng Java</h1>
+    <h2><i class="fa fa-book" aria-hidden="true"></i> Tạo 1 CLASS</h2>
+    <p>Để tạo một lớp, hãy sử dụng từ khóa <b><u><span style="color: red;">class</span></u></b>:</p>
+    <pre>
+      <code class="language-java">
+// Tạo class có tên là Huy với biến x:
+public class Huy 
+{
+  int x = 5;
+}
+      </code>
+    </pre>
+    <div class="Note">
+      <p><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Hãy nhớ từ chương Cú pháp Java rằng một lớp luôn phải bắt đầu bằng chữ cái đầu tiên viết hoa và tên của tệp Java phải khớp với tên lớp.
+      </p>
+    </div>
+    <h2><i class="fa fa-book" aria-hidden="true"></i> Tạo đối tượng</h2>
+<pre>
+  <code class="language-java">
+    // Tạo đối tượng từ Class có sẵn
+    public class Huy 
+      {
+        int x = 5;
+        int y = 6;
+        int z = 7;
+        int a = 8;
+        int b = 9;
+      // tạo đối tượng myObj
+        public static void main(String[] args) {
+        Huy myObj = new Huy();
+        Huy myObj1 = new Huy();
+        Huy myObj2 = new Huy();
+        System.out.println(myObj.x);// x là biến ta tạo ở class
+        System.out.println(myObj1.x);// x là biến ta tạo ở class
+        System.out.println(myObj2.x);// x là biến ta tạo ở class
+        System.out.println(myObj.y);// y là biến ta tạo ở class
+        System.out.println(myObj.z);// z là biến ta tạo ở class
+        System.out.println(myObj.a);// a là biến ta tạo ở class
+        System.out.println(myObj.b);// b là biến ta tạo ở class
+        }     
+      }
+// Result 5 5 5 6 7 8 9
+  </code>
+</pre>
+<h1 id="Thuộc tính lớp Java"><i class="fa fa-tags" aria-hidden="true"></i>Thuộc tính lớp JAVA</h1>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Thuộc tính lớp java</h2>
+<p>Biến x mà ta dùng cũng chính là thuộc tính của class</p>
+<pre>
+  <code class="language-java">
+public class Main
+{
+  int x = 9; // Thuộc tính x
+  int y = 6; // Thuộc tính y
+  int z = 2006; // Thuộc tính z
+}
+  </code>
+</pre>
+<p>Thuật ngữ khác gọi là <u>Trường</u></p>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Truy cập các thuộc tính</h2>
+<p>Bạn có thể truy cập các thuộc tính bằng cách tạo một đối tượng của lớp và bằng cách sử dụng cú pháp dấu chấm (.)</p>
+<pre>
+  <code class="language-java">
+public class Main
+{
+  int x = 5;
+//tạo đối tượng tên myObj và in giá trị của x
+  public static void main(String[] args)
+  {
+    Main myObj = new Main();
+    myObj.x = 40;// sửa đổi giá trị thuộc tính(ghi đè giá trị hiện có)
+    System.out.println(myObj.x)
+  }
+} //result 40
+  </code>
+</pre>
+<p>Nếu bạn không muốn ghi đè các giá trị hiện có, hãy khai báo thuộc tính là final</p>
+<pre>
+  <code class="language-java">
+public class Main {
+  final int x = 10;
+
+  public static void main(String[] args) {
+    Main myObj = new Main();
+    myObj.x = 25; // will generate an error: cannot assign a value to a final variable
+    System.out.println(myObj.x);
+  }
+}
+</code>
+</pre>
+<p>Từ khóa này final hữu ích khi bạn muốn một biến luôn lưu trữ cùng một giá trị, như PI (3.14159...).</p>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Nhiều đối tượng</h2>  
+<p>Nếu bạn tạo nhiều đối tượng của một lớp, bạn có thể thay đổi giá trị thuộc tính trong một đối tượng mà không ảnh hưởng đến giá trị thuộc tính trong đối tượng kia</p>
+<pre>
+  <code class="language-java">
+    //Ví dụ : Thay đổi giá trị x thành 25 trong myObj2 và giữ x nguyên myObj1
+public class Main {
+  int x = 5;
+
+  public static void main(String[] args) {
+    Main myObj1 = new Main();  // Object 1
+    Main myObj2 = new Main();  // Object 2
+    myObj2.x = 25;
+    System.out.println(myObj1.x);  // Outputs 5
+    System.out.println(myObj2.x);  // Outputs 25
+  }
+}
+  </code>
+</pre>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Nhiều thuộc tính</h2>
+<p>Bạn có thể chỉ định nhiều thuộc tính tùy ý</p>
+<pre>
+  <span>Ví dụ:</span>
+  <code class="language-java">
+    public class Main {
+  String fname = "Lâm";
+  String lname = "Huy";
+  int age = 20;
+
+  public static void main(String[] args) {
+    Main myObj = new Main();
+    System.out.println("Name: " + myObj.fname + " " + myObj.lname);//cộng 2 đối tượng
+    System.out.println("Age: " + myObj.age);
+  }
+}//result Name: Lâm Huy Age: 20
+  </code>
+</pre>
+<h1 id="Phương thức lớp Java"><i class="fa fa-tags" aria-hidden="true"></i> Phương thức lớp Java</h1>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Phương thức Java</h2>
+<p>Các phương thức được khai báo trong một lớp và chúng được sử dụng để thực hiện các hành động nhất định</p>
+<span style="font-size: 24px;">Ví dụ:</span>
+<pre><code class="language-java">
+  // Tạo 1 phương thức tên myMethod()
+public class Main {
+  static void myMethod() {
+    System.out.println("Hello World!");
+  }
+}
+</code></pre>
+<p>myMethod() in ra một văn bản (hành động) khi nó được gọi . Để gọi một phương thức, hãy viết tên phương thức theo sau là hai dấu ngoặc đơn () và dấu chấm phẩy ;</p>
+<pre>
+  <code class="language-java">//Bên trong main gọi myMethod()
+public class Main {
+  static void myMethod() {
+    System.out.println("Hello World!");
+  }
+// Tạo myMethod()
+  public static void main(String[] args) {
+    myMethod();// gọi myMethod
+  }
+}
+
+// Outputs "Hello World!"
+  </code>
+</pre>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Static vs Public</h2>
+<pre>
+  <code class="language-java">
+public class Main {
+  // Static method
+  static void myStaticMethod() {
+    System.out.println("Static methods can be called without creating objects");
+  }
+// Gọi trực tiếp từ main é
+  // Public method
+  public void myPublicMethod() {
+    System.out.println("Public methods must be called by creating objects");
+  }
+// Phải tạo object
+  // Main method
+  public static void main(String[] args) {
+    myStaticMethod(); // Call the static method
+
+    Main myObj = new Main(); // Create an object of MyClass
+    myObj.myPublicMethod(); // Call the public method
+  }
+}
+// Ví dụ so sánh 2
+public class Student {
+    // Biến instance - cần object để truy cập
+    public String name = "Lâm";
+    public int age = 20;
+
+    // Biến static - thuộc về class, không cần object
+    static int studentCount = 0;
+
+    // Constructor - mỗi khi tạo object thì tăng số lượng sinh viên
+    public Student() {
+        studentCount++; // Có thể truy cập biến static từ constructor
+    }
+
+    // Phương thức public - cần object để gọi
+    public void showInfo() {
+        System.out.println("Tên: " + name);
+        System.out.println("Tuổi: " + age);
+    }
+
+    // Phương thức static - có thể gọi trực tiếp từ class
+    public static void showTotalStudents() {
+        System.out.println("Tổng số sinh viên: " + studentCount);
+    }
+
+    // Phương thức main để chạy chương trình
+    public static void main(String[] args) {
+        // Gọi phương thức static mà không cần tạo object
+        Student.showTotalStudents(); // Output: 0
+
+        // Tạo object
+        Student s1 = new Student();
+        Student s2 = new Student();
+
+        // Gọi phương thức public thông qua object
+        s1.showInfo();
+
+        // Gọi lại phương thức static để xem số lượng sinh viên
+        Student.showTotalStudents(); // Output: 2
+    }
+}
+  </code>
+</pre>
+<div class="Note">
+  <p><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Dùng public để mở quyền truy cập cho các thành phần</p>
+  <p><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Dùng static để gắn thành phần với class, giúp tiết kiệm bộ nhớ và dễ truy cập</p>
+</div>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Phương thức truy cập bằng đối tượng</h2>
+<p>Ví dụ: Tạo 1 đối tượng Car gọi các phương thức fullThrottle và speed và chạy chương trình</p>
+<pre>
+  <code class="language-java">//Tạo class Main
+public class Main{
+  public void fullThrottle(){
+    System.out.println("Xe đang chạy hết tốc!");
+  }
+   // Create a fullThrottle() method
+  public void speed(int maxSpeed){
+    System.out.println("Max speed is: "+ maxSpeed);
+  }
+   // Create a speed() method
+  public static void main(String[] args){
+    Main car = new Main();// tạo obj car
+    car.fullThrottle();// gọi fullThrottle() method
+    car.speed(600);//gọi speed() method
+  }
+}// result Xe đang chạy hết tốc!
+//Max speed is: 600
+  </code>
+</pre>
+<h1 id="Các hàm tạo Java"><i class="fa fa-tags" aria-hidden="true"></i> Các hàm tạo Java</h1>
+<h2><i class="fa fa-book" aria-hidden="true"></i> Java constructors</h2>
+<p>- Hàm tạo trong Java là phương thức đặc biệt được sử dụng để khởi tạo đối tượng.</p>
+<p>- Hàm khởi tạo được gọi khi một đối tượng của lớp được tạo ra.</p>
+<p>- Có thể sử dụng để thiết lập giá trị ban đầu cho các thuộc tính của đối tượng:</p>
+<p><i class="fa fa-bug" aria-hidden="true"></i> Bài tập trên lớp</p>
+<pre>
+  <code class="language-java">
+    package PhanSo;
+
+import java.util.Scanner;
+
+public class PhanSo {
+    private int tu;
+    private int mau;
+    public PhanSo() {
+        this.tu = 0;
+        this.mau = 1;
+    }
+    public PhanSo(int tu, int mau) {
+        if (mau == 0) {
+            System.out.println("Mẫu số không được bằng 0! Tự động gán mẫu = 1");
+            mau = 1;
+        }
+        if (mau < 0) {
+            tu = -tu;
+            mau = -mau;
+        }
+        this.tu = tu;
+        this.mau = mau;
+    }
+    public void nhap() {
+        Scanner nhap = new Scanner(System.in);
+        do {
+            System.out.println("Nhập tử số: ");
+            tu = nhap.nextInt();
+            System.out.println("Nhập mẫu số: ");
+            mau = nhap.nextInt();
+            if (mau == 0) 
+            {
+            	System.out.println("Mẫu số phải khác 0, nhập lại!");
+            }
+        } while (mau == 0);
+        if (mau < 0) {
+            tu = -tu;
+            mau = -mau;
+        }
+    }
+    public void hienThi() {
+        if (tu == 0) 
+        {
+        	System.out.print("0");
+        }
+        else if (mau == 1) 
+        {
+        	System.out.print(tu);
+        }
+        else
+        {
+        	System.out.print(tu + "/" + mau);
+        }
+    }
+    public void nghichDao() {
+        if (tu == 0) {
+            System.out.println("Phân số 0 không có nghịch đảo!");
+            return;
+        }
+        int temp = tu;
+        tu = mau;
+        mau = temp;
+        if (mau < 0) {
+            tu = -tu;
+            mau = -mau;
+        }
+    }
+    public PhanSo giaTriNghichDao() {
+        if (tu == 0) {
+            System.out.println("Phân số 0 không có nghịch đảo!");
+            return new PhanSo(0, 1);
+        }
+        return new PhanSo(mau, tu);
+    }
+    public double giaTriThuc() {
+        return (double) tu/mau;
+    }
+    public boolean lonHon(PhanSo a) {
+        return this.giaTriThuc() > a.giaTriThuc();
+    }
+    public PhanSo cong(PhanSo a) {
+        int t = this.tu * a.mau + a.tu * this.mau;
+        int m = this.mau * a.mau;
+       PhanSo kq = new PhanSo(t,m);
+       kq.rutGon();
+       return kq;
+    }
+
+    public PhanSo tru(PhanSo a) {
+        int t = this.tu * a.mau - a.tu * this.mau;
+        int m = this.mau * a.mau;
+        PhanSo kq = new PhanSo(t,m);
+        kq.rutGon();
+        return kq;
+    }
+
+    public PhanSo nhan(PhanSo a) {
+        int t = this.tu * a.tu;
+        int m = this.mau * a.mau;
+        PhanSo kq = new PhanSo(t,m);
+        kq.rutGon();
+        return kq;
+    }
+
+    public PhanSo chia(PhanSo a) {
+        if (a.tu == 0) {
+            System.out.println("Không thể chia cho 0!");
+            return new PhanSo(0, 1);
+        }
+        int t = this.tu * a.mau;
+        int m = this.mau * a.tu;
+        PhanSo kq = new PhanSo(t,m);
+        kq.rutGon();
+        return kq;
+    }
+    public PhanSo cong(int x) { return this.cong(new PhanSo(x, 1)); }
+    public PhanSo tru(int x)  { return this.tru(new PhanSo(x, 1)); }
+    public PhanSo nhan(int x) { return this.nhan(new PhanSo(x, 1)); }
+    public PhanSo chia(int x) { return this.chia(new PhanSo(x, 1)); }
+    private void rutGon() {
+        int ucln = gcd(Math.abs(tu), Math.abs(mau));
+        tu /= ucln;
+        mau /= ucln;
+    }
+    private int gcd(int a, int b) {
+        while (b != 0) {
+            int temp = a % b;
+            a = b;
+            b = temp;
+        }
+        return a;
+    }
+    public int Tu() 
+    { return tu; }
+    public int Mau() 
+    { return mau; }
+}
+
+  </code>
+</pre>
+</div> <!-- đây là cuối div class -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.js"></script>
+</body>
+</html>

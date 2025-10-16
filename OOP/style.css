@@ -1,0 +1,151 @@
+body {
+  background-color: #f0f0f0;
+  color: chartreuse;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  background:url(https://phongvu.vn/cong-nghe/wp-content/uploads/2025/04/hinh-nen-may-tinh-4k-21.jpg);
+  background-size: cover;
+}
+.box-menu ul li a {
+  text-decoration: none;
+  color:#e0e0e0;
+}
+*{
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+}
+.box-menu{
+  background-color: rgba(255, 149, 20, 0.832);
+  text-align: center;
+  border-radius: 999px;
+}
+.box-menu ul{
+  display: inline-flex;
+  list-style: none;
+  color: white;
+}
+.box-menu ul li{
+  width: 120px;
+  margin: 5px;
+  padding: 5px 5px 5px 5px;
+}
+.box-menu ul li:hover{
+  background: #ff5f56;
+  border-radius: 999px;
+  padding: 15px;
+  transition: 0.5s;
+}
+.box-sunmenu{
+  display: none;
+}
+.box-sunmenu ul li a{
+    color: black;
+}
+.box-menu ul li:hover .box-sunmenu{
+  display: block;
+  position: absolute;
+  background: pink;
+  border-radius: 20px;
+  margin-top: 15px;
+  margin-left: -15px;
+}
+.box-menu ul li:hover .box-sunmenu ul{
+  display: block;
+  margin: 0px;padding: 0px;
+}
+.box-menu ul li:hover .box-sunmenu ul li{
+  width: 154px;
+  text-align: left;
+  border-bottom: dotted 1px #ec0d0d;
+  background: transparent;
+  border-radius: 999px;
+  padding: 15px;
+  margin: 15px;
+}
+.box-menu ul li:hover .box-sunmenu ul li a:hover{
+  background: #facc15;
+  border-radius: 99px;
+  padding: 2px 2px 2px 2px;
+  transition: 0.5s;
+}
+.box-menu-2 {
+  display: none;
+  position: absolute;
+  background: pink;
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 20px;
+  margin-top: -80px;
+  left:100%;
+  padding: 0;
+  z-index: 1000;
+}
+
+.sunmenu-hover:hover .box-menu-2 {
+  display: block;
+}
+
+.box-menu-2 ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.box-menu-2 ul li {
+  width: 154px;
+  text-align: left;
+  border-bottom: dotted 1px #ec0d0d;
+  background: transparent;
+  border-radius: 999px;
+  padding: 15px;
+  margin: 15px;
+}
+
+.box-menu-2 ul li a {
+  color: black;
+  text-decoration: none;
+}
+
+.box-menu-2 ul li a:hover {
+  background: #facc15;
+  border-radius: 99px;
+  padding: 2px;
+  transition: 0.5s;
+}
+.sunmenu-hover{
+    position: relative;
+}
+.menu-wrapper {
+  position: relative;
+}
+.menu-wrapper:hover .box-menu-2 {
+  display: block;
+}
+.Class{
+  background-color: black;
+  padding: 25px 25px 25px 25px;
+  margin: 25px;
+  border-radius: 56px;
+  text-align: left;
+}
+.Note i.fa-exclamation-triangle{
+  color: #ec0d0d;
+}
+.Note{
+  text-decoration: underline;
+}
+h1{
+  color: #ffa90a;
+}
+h2{
+  color: aqua;
+}
+p{
+  font-size: 25px;
+}

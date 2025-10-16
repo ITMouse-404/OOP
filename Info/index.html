@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/prism-themes/themes/prism-dracula.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            background: url(https://i.pinimg.com/1200x/35/9e/66/359e66e2751454332d1eee46582cd06a.jpg);
+        }
+        p{
+            font-size: 22px;
+            color: cyan;
+        }
+        ul li{
+            color: deepskyblue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: rgb(224, 249, 128);">CODE chuyên nghiệp</h1>
+    <h2 style="color: rgb(86, 231, 54);">Chap 1 : Setter và Getter</h2>
+    <span style="color: rgb(231, 219, 218);">Setter và Getter là 2 phương thức sử dụng để cập nhật hoặc lấy ra giá trị thuộc tính, đặc biệt dành cho các thuộc tính ở phạm vi <span style="color: chartreuse;">private</span>.</span>
+    <p>Setter</p>
+    <ul>
+        <li>Setter là phương thức dùng để gán giá trị cho một thuộc tính riêng tư.</li>
+        <li>Nó cho phép bạn thay đổi dữ liệu một cách có kiểm soát, thường kèm theo kiểm tra hợp lệ.</li>
+    </ul>    
+    <pre><code class="language-java">
+        public void set<tên thuộc tính>(tham số giá trị mới)
+            {
+                this.&lt;tên thuộc tính&gt; = &lt;tham số giá trị mới&gt;
+            }
+            /*Ví dụ*/
+        public void setTen()
+        {
+            this.ten = ten;
+        }
+    </code></pre>
+    <p>Getter</p>
+    <ul>
+        <li>Getter là phương thức dùng để lấy giá trị của một thuộc tính riêng tư (private).</li>
+        <li>Nó giúp bạn truy cập dữ liệu mà không cần trực tiếp chạm vào biến đó.</li>
+    </ul>
+    <pre>
+        <code class="language-java">
+            public &lt;kiểu dữ liệu thuộc tính&gt; get&lt;tên thuộc tính&gt;()
+                {
+                    return this.&lt;tên thuộc tính&gt;;
+                }
+        </code>
+    </pre>
+    <h2 style="color: rgb(86, 231, 54);">Chap 2 : This/Private/Protected/Public/No modifier</h2>
+    <h3 style="color: aquamarine;">This</h3>
+    <p>This tham chiếu ngược lại đến đối tượng, giúp bạn có thể truy xuất đến các giá trị của đối tượng đó</p>
+    <pre><code class="language-java">
+        public class SinhVien
+        {
+            private String ten;
+            private int tuoi;
+            public SinhVien(String ten,int ten)
+            {
+                this.ten = ten;
+                this.tuoi = tuoi;
+            }
+            public String getTen()
+            {
+                return ten;
+            }
+            public void setTen()
+            {
+                this.ten = ten;
+            }
+            public int getTuoi()
+            {
+                return tuoi;
+            }
+            public void setTuoi()
+            {
+                this.tuoi = tuoi;
+            }
+        }
+    </code></pre>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.js"></script>
+</body>
+</html>

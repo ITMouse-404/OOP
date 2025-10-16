@@ -1,0 +1,172 @@
+h1{
+  font-size: 50px;
+  color: #ce1f0c;
+  font-style: italic;
+}
+h2{
+  font-size: 40px;
+  color: #de05e5;
+}
+div{
+    text-align: center;
+}
+table {
+  width: 600px;
+  margin: auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  background-color: #e5e4e4;
+  color: #050404;
+}
+
+thead {
+  background-color: #2e97dd;
+  color: rgb(12, 2, 2);
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #070606;
+}
+
+tr:hover {
+  background-color: #b3a0e8;
+}
+
+th {
+  font-size: 16px;
+}
+
+td {
+  font-size: 15px;
+}
+table,th,td{
+  border: 2px solid #050404;
+}
+p{
+  font-size: 20px;
+  background-color: #f2d9c3;
+  text-align: left;
+  padding: 15px 15px 15px 15px;
+}
+li{
+  color: aliceblue;
+}
+.endless {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ce1f0c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+}
+
+.endless:hover {
+  background-color: #e45e10;
+}
+.first{
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background-color: #000000;
+  padding: 15px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+.first:hover{
+  background-color: #f7f4f2;
+}
+body {  background:url(https://amigoscode.com/assets/thumbnails/courses/java-for-developers.webp) no-repeat top left;
+  background-color: #f0f0f0;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  background-size: cover;
+
+}
+.box-menu ul li a {
+  text-decoration: none;
+  color:#e0e0e0;
+}
+*{
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+}
+.box-menu{
+  background-color: rgba(255, 149, 20, 0.832);
+  text-align: center;
+  border-radius: 999px;
+}
+.box-menu ul{
+  display: inline-flex;
+  list-style: none;
+  color: white;
+}
+.box-menu ul li{
+  width: 170px;
+  margin: 5px;
+  padding: 5px 5px;
+}
+.box-menu ul li:hover{
+  background: #ff5f56;
+  border-radius: 999px;
+  padding: 15px;
+  transition: 0.5s;
+}
+.box-sunmenu{
+  display: none;
+}
+.box-sunmenu ul li a{
+    color: black;
+}
+.box-menu ul li:hover .box-sunmenu{
+  display: block;
+  position: absolute;
+  background: pink;
+  border-radius: 20px;
+  margin-top: 15px;
+  margin-left: -15px;
+}
+.box-menu ul li:hover .box-sunmenu ul{
+  display: block;
+  margin: 0px;padding: 0px;
+}
+.box-menu ul li:hover .box-sunmenu ul li{
+  width: 154px;
+  text-align: left;
+  border-bottom: dotted 1px #ec0d0d;
+  background: transparent;
+  border-radius: 999px;
+  padding: 15px;
+  margin: 15px;
+}
+.box-menu ul li:hover .box-sunmenu ul li a:hover{
+  background: #facc15;
+  border-radius: 99px;
+  padding: 2px 2px 2px 2px;
+  transition: 0.5s;
+}
+.box-menu-2{
+  display: none;
+  color: black;
+}
+.sunmenu-hover:hover .box-menu-2{
+  display: block; /* kết hợp với display none tạo hiệu ứng hiện ẩn*/
+  position: absolute;
+  margin-top: -50px;
+  margin-left: 154px;
+  background: rgb(232, 182, 228);
+  border-radius: 20px;
+}

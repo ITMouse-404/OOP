@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAVA</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/prism-themes/themes/prism-dracula.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+    .top-right {
+      position: fixed;
+      top: 690px;
+      right: 10px;
+      z-index: 1000;
+      background-color: #007bff;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+    }
+
+    .top-right:hover {
+      background-color: #0056b3;
+    }
+  </style>
+
+  </head>
+
+  <body>
+    <a href="#" class="top-right"><i class="fa-solid fa-robot"></i></a>
+
+    <div class="box-menu">
+      <ul>
+        <li class="active">
+          <a href="/Trangchu/index.html"><i class="fa fa-home" aria-hidden="true"></i> Home</a>
+        </li>
+        <li>
+          <a href=""><i class="fa-solid fa-user-group"></i>About US</a>
+          <div class="box-sunmenu">
+            <ul>
+              <li class="sunmenu-hover"><a><i class="fa-solid fa-blog"></i> Member<i class="fa-solid fa-angle-right"></i></a>
+                <div class="box-menu-2">
+                  <ul>
+                    <li><a href="#!"><i class="fa-solid fa-crown"></i> Lâm Gia Huy</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li><a><i class="fa-solid fa-info"></i> Information</a></li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/@jerryit71?is_from_webapp=1&sender_device=pc" target="_blank"><i class="fa-brands fa-tiktok"></i> Kênh TikTok</a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/gia.huy.lam.702631?rdid=4MHkTmz0aZ6sTYaX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BqvkmGh1o%2F#" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        </li>
+        <li>
+          <a href="0792098616"><i class="fa fa-phone" aria-hidden="true"></i> Liên Hệ</a>
+        </li>
+        <li><a href="mailto:lamgiahuyctu@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> Send email</a></li>
+        <li>
+          <a href="#"><i class="fa-solid fa-book-tanakh"></i> Learn everything you can</a>
+           <div class="box-sunmenu">
+            <ul> 
+              <li><a href="/Java/index.html"><i class="fa-brands fa-java"></i> JAVA</a></li>
+              <li><a href="/OOP/index.html"><i class="fa-solid fa-code"></i> Java OOP</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="https://www.youtube.com/@ITJerry" target="_blank"><i class="fa-brands fa-youtube"></i> My channels</a></li>
+      </ul>
+      </div>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.js"></script>
+    </script>
+    <a href="#end" class="endless">👇</a>
+    <a href="#" class="first">🔼</a>
+    <h1>Learn Java with me</h1>
+    <div>
+      <h2>Java cơ bản</h2>
+    </div>
+    <input type="checkbox" />
+    <style>
+      .box {
+        color: chocolate;
+        background-color: black;
+        text-align: center;
+        display: inline-block;
+      }
+      .box2 {
+        color: aliceblue;
+        background-color: black;
+        font-style: italic;
+        text-align: start;
+        padding: 10px;
+        margin-top: 10px;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transition: all 0.5s ease;
+      }
+
+      input[type="checkbox"]:checked ~ .box2 {
+        opacity: 1;
+        max-height: 500px;
+      }
+    </style>
+    <div class="box">Ê đây là vài web học</div>
+    <div class="box2">
+      <ul>
+        <li>W3school</li>
+        <li>ReactBits.dev</li>
+        <li>gitforme.tech</li>
+        <li>html.com</li>
+        <li>css-tricks.com</li>
+        <li>javascript.info</li>
+      </ul>
+    </div>
+    <pre>
+        <code class="language-java">
+  import java.util.Scanner;
+
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello World with java 1");
+        System.out.println("I'm Learn Java now");
+        System.out.println("Java's so goo d but I like Javascript ");
+        System.out.println("Java's so difficul");
+        System.out.println("HTML and Css which web delopver");
+        System.out.println(2 * 3 + 6 - 10/2); // điều này ta thấy được là với số ta không cần ngoặc còn chữ thì cần ""
+        int age = 19;
+        String name = "Lâm Gia Huy";
+        System.out.println("Tui tên là : " + name +  "  Hiện tại tui :"  + age); //ta thấy được dấu cộng để nối các chuỗi lại với nhau 
+        // Cứ mỗi lần ta thêm " " (text cứng) hay string hay vân vân thì ta thêm + giữa các chuỗi
+        String firstname = "Lâm";
+        String middlename = "Gia";
+        String lastname = "Huy";
+        int x = 1;
+        int y = 2;
+        System.out.println(x + y);
+        System.out.println(firstname +" "+ middlename + " " + lastname);// "" chứa test cứng 
+        // Student 
+        String ten = "Lâm Gia Huy";
+        int MSSV = 2410720;
+        int tuoi = 19;
+        float studenfee = 15.5f;
+        String studentgrade = "Computer Science";
+        System.out.println("Tên học sinh : " + ten);
+        System.out.println("Mã số sinh viên : "+MSSV);
+        System.out.println("Tuổi của khứa này : "+tuoi);
+        System.out.println("học phí : "+studenfee);
+        System.out.println("Ngành học : "+studentgrade);
+        //chu vi HCN
+        int dai = 15;
+        int rong = 18;
+        int cvhcn = (dai + rong)*2;
+        int dientich = dai*rong;
+        System.out.println("Chu vi hình chữ nhật là: "+cvhcn);
+        System.out.println("Diện tích hình chữ nhật là : "+dientich);
+        // kiểu dữ liệu
+        int myint = 15; // kiểu số nguyên
+        float myfloat = 15.5f;// kiểu số thực 
+        /*float Ee = 154e467f;// e với float và E với double là dấu , động với lỹ thừa của 10*/
+        double mydouble = 15.5d;//kiểu số thực
+        boolean myBool = true;//giá trị đúng hoặc sai
+        char mychar = 'c';//kiểu ký tự
+        String mtstring = "String";//kiểu chuỗi
+        // Boolean
+        Boolean JerryIT = true;
+        Boolean Levi = false;
+        System.out.println(JerryIT);// outputs is true
+        System.out.println(Levi);// outputs is false
+        //Char and string
+        char mychar1 = 'C';
+        String mystring = "LGH";//Kiểu dữ liệu này Stringđược sử dụng để lưu trữ một chuỗi ký tự (văn bản). Giá trị chuỗi phải được đặt trong dấu ngoặc kép:
+        //restaurant
+        String food = "Ramen";
+        int SoLuong = 2;
+        float cost = 15.5f;
+        float Sum = cost*SoLuong;
+        char Valuemoney = '$';
+        System.out.println("Nay tui đi nhà hàng ăn ramen, Tui ăn "+SoLuong+" Tô,và chi phí tui phải trả là: "+Sum+Valuemoney);
+        // restaurant
+        String food = "Ramen";
+        int SoLuong = 2;
+        float cost = 15.5f;
+        float Sum = cost * SoLuong;
+        char Valuemoney = '$';
+        System.out.println("Nay tui đi nhà hàng ăn ramen, Tui ăn " + SoLuong + " Tô,và chi phí tui phải trả là: " + Sum+ Valuemoney);
+        // Ép kiểu java
+        /*Ép kiểu đúc mở rộng */
+        int nguyen = 9;
+        double thuc = nguyen;
+        System.out.println(nguyen); // truyền một lại có giá trị nhỏ sang loại có giá trị lớn hơn
+        System.out.println(thuc);
+        /*Ép kiểu đúc thu hẹp */
+        double THUC = 9.49d;
+        int NGUYEN = (int)THUC;
+        System.out.println(THUC);
+        System.out.println(NGUYEN);
+        // Ví dụ về Game;
+        int maxScore = 500;
+        int playerSCore = 379;
+        float percentage = (float)maxScore/playerSCore*100.0f;// Java tính theo từ trái sang mà / * có cùng độ ưu tiên
+        System.out.println("Player's percentage is : "+percentage);
+        // toán tử 
+        int sum1 = 100 + 50;
+        int sum2 = sum1 +250;
+        int sum3 = sum2 + 350;
+        int sum4 = sum3 + 450;
+        System.out.println(sum1+" "+sum2+" "+sum3+" "+sum4);
+    }
+}
+</code>
+    </pre>
+    <h1>Các kiểu dữ liệu không nguyên thủy</h1>
+
+    <h2>
+      Các kiểu dữ liệu không nguyên thủy được gọi là kiểu tham chiếu vì chúng
+      tham chiếu đến các đối tượng.
+    </h2>
+    <ol>
+      <p>
+        Sự khác biệt chính giữa kiểu dữ liệu nguyên thủy và không nguyên thủy
+        là:
+      </p>
+      <li>
+        Các kiểu dữ liệu nguyên thủy trong Java được xác định trước và tích hợp
+        sẵn trong ngôn ngữ, trong khi các kiểu dữ liệu không nguyên thủy được
+        lập trình viên tạo ra (ngoại trừ String).
+      </li>
+      <li>
+        Các kiểu không nguyên thủy có thể được sử dụng để gọi các phương thức
+        nhằm thực hiện các thao tác nhất định, trong khi các kiểu nguyên thủy
+        thì không thể.
+      </li>
+      <li>
+        Các kiểu dữ liệu nguyên thủy bắt đầu bằng chữ cái thường (như int),
+        trong khi các kiểu dữ liệu không nguyên thủy thường bắt đầu bằng chữ cái
+        hoa (như String).
+      </li>
+      <li>
+        Các kiểu dữ liệu nguyên thủy luôn giữ một giá trị, trong khi các kiểu dữ
+        liệu không nguyên thủy có thể giữ một giá trị null.
+      </li>
+      <li>
+        Ví dụ về các kiểu không nguyên thủy là Chuỗi , Mảng , Lớp , v.v. Bạn sẽ
+        tìm hiểu thêm về những kiểu này trong chương sau.
+      </li>
+    </ol>
+    <h1>Ép kiểu Java</h1>
+    <p>
+      Ép kiểu là khi bạn gán giá trị của một kiểu dữ liệu nguyên thủy cho một
+      kiểu khác. </p> 
+      <p>
+        Trong Java, có hai loại ép kiểu: - Mở rộng Ép kiểu (tự động) -
+        chuyển đổi kiểu nhỏ hơn thành kiểu lớn hơn byte-> short-> char-> int-
+        long> - float> ->double - Thu hẹp Ép kiểu (thủ công) - chuyển đổi kiểu lớn
+        hơn thành kiểu có kích thước nhỏ hơn double-> float-> long-> int-> char-
+        short> ->byte
+      </p>
+   
+    <h1>Các toán tử</h1>
+    <table cellpadding="8" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Operator</th>
+          <th>Example</th>
+          <th>Same As</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>=</td>
+          <td>x = 5</td>
+          <td>x = 5</td>
+        </tr>
+        <tr>
+          <td>+=</td>
+          <td>x += 3</td>
+          <td>x = x + 3</td>
+        </tr>
+        <tr>
+          <td>-=</td>
+          <td>x -= 3</td>
+          <td>x = x - 3</td>
+        </tr>
+        <tr>
+          <td>*=</td>
+          <td>x *= 3</td>
+          <td>x = x * 3</td>
+        </tr>
+        <tr>
+          <td>/=</td>
+          <td>x /= 3</td>
+          <td>x = x / 3</td>
+        </tr>
+        <tr>
+          <td>%=</td>
+          <td>x %= 3</td>
+          <td>x = x % 3</td>
+        </tr>
+        <tr>
+          <td>&=</td>
+          <td>x &= 3</td>
+          <td>x = x & 3</td>
+        </tr>
+        <tr>
+          <td>|=</td>
+          <td>x |= 3</td>
+          <td>x = x | 3</td>
+        </tr>
+        <tr>
+          <td>^=</td>
+          <td>x ^= 3</td>
+          <td>x = x ^ 3</td>
+        </tr>
+        <tr>
+          <td>>>=</td>
+          <td>x >>= 3</td>
+          <td>x = x >> 3</td>
+        </tr>
+        <tr>
+          <td><<=</td>
+          <td>x <<= 3</td>
+          <td>x = x << 3</td>
+        </tr>
+        <tr>
+          <td>==</td>
+          <td>Equal to</td>
+          <td>x == y</td>
+        </tr>
+        <tr>
+          <td>!=</td>
+          <td>Not equal</td>
+          <td>x != y</td>
+        </tr>
+        <tr>
+          <td>></td>
+          <td>Greater than</td>
+          <td>x > y</td>
+        </tr>
+        <tr>
+          <td><</td>
+          <td>Less than</td>
+          <td>x < y</td>
+        </tr>
+        <tr>
+          <td>>=</td>
+          <td>Greater than or equal to</td>
+          <td>x >= y</td>
+        </tr>
+        <tr>
+          <td><=</td>
+          <td>Less than or equal to</td>
+          <td>x <= y</td>
+        </tr>
+      </tbody>
+    </table>
+    <h1>String : chuỗi nè mấy ghệ</h1>
+    <p>
+      Chuỗi được sử dụng để lưu trữ văn bản. Một String biến chứa một tập hợp
+      các ký tự được bao quanh bởi dấu ngoặc kép ví dụ:Tạo 1 biến có kiểu dữ
+      liệu String và cho nó 1 giá trị
+    </p>
+    <code class="language-java">String helu = "Hello";</code>
+    <h2>Chiều dài chuỗi</h2>
+    <p>
+      Chuỗi trong Java thực chất là một đối tượng, chứa các phương thức có thể
+      thực hiện một số thao tác nhất định trên chuỗi. Ví dụ, độ dài của một
+      chuỗi có thể được tìm thấy bằng length() phương thức:
+    </p>
+    <pre>
+    <code class="language-java">
+      String txt = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      System.out.println("The length of the txt string is: " + txt.length());
+    </code>
+  </pre>
+    <h1>Toán JAVA</h1>
+    <h2>Math.max(x,y) & Math.min(x,y)</h2>
+    <p>
+      Phương pháp này có thể được sử dụng để tìm giá trị cao nhất của x và y
+      :<span style="color: rgb(236, 10, 10)"
+        ><b>Math.max(x,y) và Math.min(x,y)</b></span
+      >
+    </p>
+    <p>Ví dụ nè:</p>
+    <pre>
+    <code class="language-java">
+    public class Main {
+  public static void main(String[] args) {
+    System.out.println(Math.min(5, 10)); // output : 5 
+    System.out.println(Math.max(5, 10)); // output : 10 
+  }
+}
+</code></pre>
+    <h2>Toán.sqrt( x )</h2>
+    <p>
+      Phương pháp này trả về căn bậc hai của x :<span
+        style="color: rgb(106, 49, 219)"
+        >Math.sqrt(x)</span
+      >
+    </p>
+    <pre><code class="language-java">public class Main {
+  public static void main(String[] args) {
+    System.out.println(Math.sqrt(64));// Output : 8.0
+  }
+}
+</code></pre>
+    <h2>Toán.abs( x )</h2>
+    <p>
+      Phương pháp này trả về giá trị tuyệt đối (dương) của x :<span
+        style="color: rgb(169, 9, 232)"
+        >Math.abs(x)</span
+      >
+    </p>
+    <pre><code class="language-java">
+  public class Main{
+    pulic static void main(String[] args){
+      System.out.println(Math.abs(-4.7));// Output : 4.7
+    }
+  }
+</code></pre>
+    <h2>Math Random</h2>
+    <p>
+      <span style="color: crimson">Math.random()</span>trả về một số ngẫu nhiên
+      trong khoảng từ 0,0 (bao gồm) đến 1,0 (không bao gồm):
+    </p>
+    <pre><code class="language-java">public class Main {
+  public static void main(String[] args) {
+    System.out.println(Math.random());  
+  }
+}
+// Để kiểm soát số ngẫu nhiên tốt hơn, ví dụ, nếu bạn chỉ muốn một số ngẫu nhiên từ 0 đến 100, bạn có thể sử dụng công thức sau:
+int randomNum = (int)(Math.random() * 101);  // 0 to 100
+</code></pre>
+    <h1>Boolean</h1>
+    <p>
+      Trong lập trình, bạn thường cần một kiểu dữ liệu chỉ có thể có một trong
+      hai giá trị, như:
+    </p>
+    <ul style="list-style-type: circle">
+      <li>Yes/No</li>
+      <li>True/false</li>
+      <li>On/Off</li>
+    </ul>
+    <pre><code class="language-java">boolean Javeisdif = true;
+boolean antissmall = false;
+System.out.println(Javaisdif);    // Outputs true
+System.out.println(antissmall);  // Outputs false</code></pre>
+    <h2>Biểu thức Boolean</h2>
+    <p>
+      Biểu thức boolean trả về giá trị boolean:
+      <span style="color: brown">true hoặc false</span>. Điều này hữu ích để xây
+      dựng logic và đưa ra quyết định trong các chương trình. Ví dụ, bạn có thể
+      sử dụng toán tử so sánh , chẳng hạn như toán tử lớn hơn ( >), để tìm hiểu
+      xem một biểu thức (hoặc một biến) là đúng hay sai:
+    </p>
+    <pre><code class="language-java">int x = 10;
+int y = 9;
+System.out.println(x > y); // returns true, because 10 is greater than 9</code></pre>
+    <p>
+      Trong các ví dụ dưới đây, chúng ta sử dụng toán tử bằng
+      <span style="color: rgb(237, 9, 9)">( == )</span> để đánh giá một biểu
+      thức:
+    </p>
+    <pre><code class="language-java">int x = 10;
+System.out.println(x == 10); // returns true, because the value of x is equal to 10
+System.out.println(10 == 15); // returns false, because 10 is not equal to 15</code></pre>
+    <h2>VÍ DỤ THỰC TẾ</h2>
+    \
+    <p>kiểm tra độ tuổi có thể bầu cử</p>
+    <pre><code class="language-java">int age = 22;
+  int voteage = 18;
+  if(age >= voteage)
+  {
+    System.out.println("Old enough to vote");
+  }
+  else
+  {
+    System.out.println("Old not enough to vote");
+  }
+</code></pre>
+    <h1>IF....ELSE</h1>
+    <h2>Điều kiện Java và câu lệnh If</h2>
+    <p>
+      Các điều kiện và câu lệnh if cho phép bạn kiểm soát luồng chương trình -
+      quyết định mã nào sẽ chạy và mã nào sẽ bị bỏ qua. Hãy nghĩ về nó như cuộc
+      sống thực: Nếu trời mưa, hãy mang theo ô. Nếu không, đừng làm gì cả.
+
+      <span style="color: brown"
+        ><i><b>Mỗi if câu lệnh</b></i></span
+      >
+      cần có một điều kiện dẫn đến
+      <span style="color: brown"
+        ><b><i>true hoặc false</i></b></span
+      >. Điều này có nghĩa là
+      <span style="color: brown"
+        ><u
+          ><b>if các câu lệnh hoạt động song song với boolean các giá trị</b></u
+        ></span
+      >
+    </p>
+    <pre><code class="language-java">boolean israining = true;
+  if(israining){
+  System.out.println("Bring an UMBRELLA!")
+  }
+</code></pre>
+    <p>mấy cái if else không khác C++ nha</p>
+    <h1>Toán tử ba ngôi</h1>
+   
+    <pre>  <span style="color: chartreuse;"> Cú pháp 👉 variable = (condition) ? expressionTrue : expressionFalse;</span>
+        <code class="language-java">int time = 20;
+String result = (time < 18) ? "Good day." : "Good evening.";
+System.out.println(result);</code></pre>
+<h1>Switch case</h1>
+<pre><span style="color: rgb(5, 233, 47);">Cú pháp</span> 
+  <code class="language-java">switch(expression) {
+  case x:
+    // code block
+    break;
+  case y:
+    // code block
+    break;
+  default:
+    // code block
+}</code></pre>
+<span style="color:chartreuse;font-size: 30px;"><i><b>Switch Case hoạt động như này</b></i></span>
+<ul style="background-color: rgb(2, 102, 102);">
+  <li>Biểu switch thức được đánh giá một lần.</li>
+  <li>Kết quả được so sánh với từng case giá trị.</li>
+  <li>Nếu có sự khớp, khối mã khớp sẽ chạy.</li>
+  <li>Câu lệnh này break dừng việc chuyển đổi sau khi trường hợp khớp đã chạy.</li>
+  <li>Câu default lệnh sẽ chạy nếu không có kết quả khớp.</li>
+</ul>
+<pre>
+<code class="language-java">
+  int day = 6;
+  switch(day){
+    case 1:
+    System.out.println("Monday");
+    break;
+  case 2:
+    System.out.println("Tuesday");
+    break;
+  case 3:
+    System.out.println("Wednesday");
+    break;
+  case 4:
+    System.out.println("Thursday");
+    break;
+  case 5:
+    System.out.println("Friday");
+    break;
+  case 6:
+    System.out.println("Saturday");
+    break;
+  case 7:
+    System.out.println("Sunday");
+    break;  
+    }
+    // output Saturday
+</code></pre>
+<h2>Default keyWord</h2>
+<pre><code class="language-java">int day = 4;
+switch (day) {
+  case 6:
+    System.out.println("Today is Saturday");
+    break;
+  case 7:
+    System.out.println("Today is Sunday");
+    break;
+  default:
+    System.out.println("Looking forward to the Weekend");
+}
+// Outputs "Looking forward to the Weekend"</code></pre>
+<p>Default chỉ định một số mã để chạy nếu không có trường hợp nào khớp</p>
+<h1>While Loop</h1>
+<pre><code class="language-java">while(condition)
+  {
+  // code in here
+  }
+  //Example
+  int x = 1; // start x = 1 ; x < 5 ; x++
+  while(x < 5)
+  {
+    System.out.println(x);// output 1 2 3 4
+    x++;
+  }
+  // Đếm ngược
+  int count = 5; // start count = 5 ; count > 0 ; count--;
+  while(count > 0)
+  {
+    System.out.println(count);
+    count--;
+  }
+    System.out.println("mày đã hết thời gian biện hộ vui lòng cút");
+</code></pre>
+<h1>Do While</h1>
+<pre><code class="language-java">
+  Do{
+    //code in here
+  }
+  While(condition);
+  // Ví dụ
+  public class Main {
+  public static void main(String[] args) {
+    int i = 10;
+    do {
+      System.out.println("i is " + i);
+      i++;
+    } while (i < 5);
+  }
+}
+</code></pre>
+<p>Ví dụ dưới đây sử dụng một do/while vòng lặp. <span style="color: darkred;"><u>Vòng lặp sẽ luôn được thực thi ít nhất một lần</u></span>, ngay cả khi điều kiện sai, vì khối mã được thực thi trước khi điều kiện được kiểm tra:</p>
+<div id="end"></div>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.js"></script>
+    <p style="color: rgb(17, 223, 6);background-color: rgb(58, 179, 239);border-radius: 99px;">                                     END                                                 </p>
+  </body>
+</html>

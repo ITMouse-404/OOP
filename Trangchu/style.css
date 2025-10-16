@@ -1,0 +1,86 @@
+body {
+  background-color: #f0f0f0;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  background:url(/1372963.png) no-repeat top left;
+  background-size: cover;
+}
+.box-menu ul li a {
+  text-decoration: none;
+  color:#e0e0e0;
+}
+*{
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+}
+.box-menu{
+  background-color: rgba(255, 149, 20, 0.832);
+  text-align: center;
+  border-radius: 999px;
+}
+.box-menu ul{
+  display: inline-flex;
+  list-style: none;
+  color: white;
+}
+.box-menu ul li{
+  width: 170px;
+  margin: 5px;
+  padding: 5px 5px;
+}
+.box-menu ul li:hover{
+  background: #ff5f56;
+  border-radius: 999px;
+  padding: 15px;
+  transition: 0.5s;
+}
+.box-sunmenu{
+  display: none;
+}
+.box-sunmenu ul li a{
+    color: black;
+}
+.box-menu ul li:hover .box-sunmenu{
+  display: block;
+  position: absolute;
+  background: pink;
+  border-radius: 20px;
+  margin-top: 15px;
+  margin-left: -15px;
+}
+.box-menu ul li:hover .box-sunmenu ul{
+  display: block;
+  margin: 0px;padding: 0px;
+}
+.box-menu ul li:hover .box-sunmenu ul li{
+  width: 154px;
+  text-align: left;
+  border-bottom: dotted 1px #ec0d0d;
+  background: transparent;
+  border-radius: 999px;
+  padding: 15px;
+  margin: 15px;
+}
+.box-menu ul li:hover .box-sunmenu ul li a:hover{
+  background: #facc15;
+  border-radius: 99px;
+  padding: 2px 2px 2px 2px;
+  transition: 0.5s;
+}
+.box-menu-2{
+  display: none;
+  color: black;
+}
+.sunmenu-hover:hover .box-menu-2{
+  display: block; /* kết hợp với display none tạo hiệu ứng hiện ẩn*/
+  position: absolute;
+  margin-top: -50px;
+  margin-left: 154px;
+  background: rgb(232, 182, 228);
+  border-radius: 20px;
+}
